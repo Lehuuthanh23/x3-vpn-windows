@@ -1,0 +1,218 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "BD642F00",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "7.99",
+      "familyShareable" : false,
+      "internalID" : "BC14B053",
+      "localizations" : [
+        {
+          "description" : "X3 VPN Monthly",
+          "displayName" : "X3 VPN Monthly Subscription",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "ios_1m_sub",
+      "referenceName" : "One Month Subscription",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "29.99",
+      "familyShareable" : false,
+      "internalID" : "2B3F7D2C",
+      "localizations" : [
+        {
+          "description" : "Get access to all premium features",
+          "displayName" : "X3 VPN 6 Month Subscription",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "ios_6m_sub",
+      "referenceName" : "Six Months Subscription",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "48.00",
+      "familyShareable" : false,
+      "internalID" : "561170D6",
+      "localizations" : [
+        {
+          "description" : "Get access to all premium features",
+          "displayName" : "X3 VPN Yearly Subscription",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "ios_12m_sub",
+      "referenceName" : "12 Months Subscriptions",
+      "type" : "Consumable"
+    }
+  ],
+  "settings" : {
+    "_compatibilityTimeRate" : {
+      "3" : 6
+    },
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ],
+    "_timeRate" : 1002
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "EDC64F8B",
+      "localizations" : [
+
+      ],
+      "name" : "X3VPN",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "7.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "BC14B053",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "X3 VPN Monthly",
+              "displayName" : "X3 VPN Monthly Subscription",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "ios_1m_sub",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "One Month Subscription",
+          "subscriptionGroupID" : "EDC64F8B",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "29.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "2B3F7D2C",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Get access to all premium features",
+              "displayName" : "X3 VPN 6 Month Subscription",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "ios_6m_sub",
+          "recurringSubscriptionPeriod" : "P6M",
+          "referenceName" : "Six Months Subscription",
+          "subscriptionGroupID" : "EDC64F8B",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "48.00",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "561170D6",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Get access to all premium features",
+              "displayName" : "X3 VPN Yearly Subscription",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "ios_12m_sub",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "12 Months Subscriptions",
+          "subscriptionGroupID" : "EDC64F8B",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

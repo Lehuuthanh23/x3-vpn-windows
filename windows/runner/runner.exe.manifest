@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Lưu ý: KHÔNG thêm khối <trustInfo>/<requestedExecutionLevel> vào file này.
+  Plugin wireguard_flutter đã ép X3VPN.exe chạy bằng quyền Administrator qua
+  linker flag /MANIFESTUAC:"level='requireAdministrator' uiAccess='false'"
+  (windows/CMakeLists.txt của plugin). Khai báo UAC hai nơi sẽ gây xung đột
+  khi manifest tool merge. Xem docs/windows-port/03-vpn-core-and-wireguard.md.
+-->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <application xmlns="urn:schemas-microsoft-com:asm.v3">
+    <windowsSettings>
+      <dpiAwareness xmlns="http://schemas.microsoft.com/SMI/2016/WindowsSettings">PerMonitorV2</dpiAwareness>
+    </windowsSettings>
+  </application>
+  <compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1">
+    <application>
+      <!-- Windows 10 and Windows 11 -->
+      <supportedOS Id="{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}"/>
+    </application>
+  </compatibility>
+</assembly>
